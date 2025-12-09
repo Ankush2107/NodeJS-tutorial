@@ -36,5 +36,5 @@ export const login = async (req, res) => {
 
 export const getMe = async (req, res) => {
     const user = await User.findById(req.user.id);
-    res.sttaus(200).json({success: true, data: user})
+    res.status(200).json({success: true, data: user})
 }
